@@ -1,0 +1,11 @@
+name: MapTransfer
+version: '1.0-SNAPSHOT'
+main: dev.bokukoha.mapTransfer.MapTransfer
+api-version: '1.21'
+commands:
+  maptransfer:
+    usage: /maptransfer <worldName>
+    permission: maptransfer.use
+permissions:
+  maptransfer.use:
+    default: op
